@@ -1,0 +1,4 @@
+# Vagrant files
+.vagrant/
+# macOS files
+.DS_Store
